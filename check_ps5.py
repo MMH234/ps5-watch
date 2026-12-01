@@ -21,7 +21,7 @@ for i in range(CHECKS):
         page = r.text
         if r.status_code == 200 and "Certified Refurbished" in page:
             good_loads += 1
-            if "Not available for purchasexyz" in page:
+            if "Not available for purchase" in page:
                 print(f"Check {i + 1}: still unavailable")
             else:
                 requests.post(
