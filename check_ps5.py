@@ -18,7 +18,7 @@ if r.status_code != 200 or "Certified Refurbished" not in page:
     print(f"Problem loading page (status {r.status_code})")
     sys.exit(1)
 
-if "Not available for purchase" in page:
+if "Not available for purchasexyz" in page:
     print("Still unavailable")
 else:
     requests.post(
